@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Restaurant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="resturantfinal.css" />
+  </head>
+
+  <body>
+    <nav>
+      <div class="logo">TR</div>
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#booking">Booking</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home">
+      <h1>The Restaurant</h1>
+      <p>Welcome to Our Fine Dining Experience</p>
+      <div class="menu-showcase">
+        <div class="menu-item">
+          <img
+            src="https://media.istockphoto.com/id/1365548297/photo/spicy-indian-chicken-tikka-masala-served-at-an-expensive-fine-dining-restaurant.jpg?s=612x612&w=0&k=20&c=snn7wGdWMj0nYOjHNG7z4jgmhZ8071qnb_apYG6V5qs="
+            alt="Starters"
+          />
+          <h3>Starters</h3>
+          <ul>
+            <li>Fresh Garden Salad</li>
+            <li>Bruschetta Italiana</li>
+            <li>Chef's Soup of the Day</li>
+            <li>Garlic Herb Bread</li>
+          </ul>
+        </div>
+        <div class="menu-item">
+          <img
+            src="https://img.freepik.com/free-photo/close-up-delicious-chicken-meal_23-2150741745.jpg?semt=ais_incoming&w=740&q=80"
+            alt="Main Course"
+          />
+          <h3>Main Course</h3>
+          <ul>
+            <li>Grilled Chicken Supreme</li>
+            <li>Pasta Bolognese</li>
+            <li>Grilled Atlantic Salmon</li>
+            <li>Vegetable Stir Fry</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking">
+      <div class="booking-container">
+        <h2>Reserve Your Table</h2>
+        <form>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="firstName">First Name</label>
+              <input
+                type="text"
+                id="firstName"
+                name="firstName"
+                placeholder="Enter your first name"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="lastName">Last Name</label>
+              <input
+                type="text"
+                id="lastName"
+                name="lastName"
+                placeholder="Enter your last name"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Enter your email"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              placeholder="Enter your phone number"
+              required
+            />
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="date">Reservation Date</label>
+              <input type="date" id="date" name="date" required />
+            </div>
+            <div class="form-group">
+              <label for="time">Preferred Time</label>
+              <select id="time" name="time" required>
+                <option value="">Select Time</option>
+                <option value="12:00">12:00 PM</option>
+                <option value="12:30">12:30 PM</option>
+                <option value="13:00">1:00 PM</option>
+                <option value="13:30">1:30 PM</option>
+                <option value="18:00">6:00 PM</option>
+                <option value="18:30">6:30 PM</option>
+                <option value="19:00">7:00 PM</option>
+                <option value="19:30">7:30 PM</option>
+                <option value="20:00">8:00 PM</option>
+                <option value="20:30">8:30 PM</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="guests">Number of Guests</label>
+              <select id="guests" name="guests" required>
+                <option value="">Select Guests</option>
+                <option value="1">1 Guest</option>
+                <option value="2">2 Guests</option>
+                <option value="3">3 Guests</option>
+                <option value="4">4 Guests</option>
+                <option value="5">5 Guests</option>
+                <option value="6">6+ Guests</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="occasion">Special Occasion</label>
+              <select id="occasion" name="occasion">
+                <option value="">Select Occasion</option>
+                <option value="birthday">Birthday</option>
+                <option value="anniversary">Anniversary</option>
+                <option value="business">Business Meeting</option>
+                <option value="romantic">Romantic Dinner</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="requests">Special Requests</label>
+            <textarea
+              id="requests"
+              name="requests"
+              rows="4"
+              placeholder="Any dietary restrictions, seating preferences, or special requests..."
+            ></textarea>
+          </div>
+
+          <button type="submit" class="submit-btn">Reserve Table</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+      <div class="about-container">
+        <div class="about-text">
+          <h2>About The Restaurant</h2>
+          <p>
+            Welcome to The Restaurant, where culinary excellence meets warm
+            hospitality. Established in 2010, we have been serving our community
+            with passion and dedication for over a decade.
+          </p>
+
+          <p>
+            Our talented chefs use only the finest, locally-sourced ingredients
+            to create dishes that blend traditional flavors with modern culinary
+            techniques. From our signature starters to our mouth-watering main
+            courses, every dish is crafted with love and attention to detail.
+          </p>
+
+          <p>
+            We believe that dining is not just about food—it's about creating
+            memorable experiences. Our elegant ambiance, combined with
+            exceptional service, makes every visit special whether you're
+            celebrating a milestone, enjoying a romantic dinner, or simply
+            sharing a meal with friends and family.
+          </p>
+
+          <p>
+            Join us for an unforgettable dining experience where every meal
+            tells a story and every guest becomes part of our family.
+          </p>
+        </div>
+        <div class="about-image">
+          <img
+            src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+            alt="Restaurant Interior"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <div class="contact-container">
+        <div class="contact-info">
+          <h2>Get In Touch</h2>
+
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div class="contact-details">
+              <h3>Address</h3>
+              <p>
+                123 Fine Dining Street<br />Sukkur, Sindh
+                65200
+              </p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div class="contact-details">
+              <h3>Phone</h3>
+              <p>+921-234567</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">✉️</div>
+            <div class="contact-details">
+              <h3>Email</h3>
+              <p>info@therestaurant.com</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">⏰</div>
+            <div class="contact-details">
+              <h3>Hours</h3>
+              <p>
+                Monday - Thursday: 11 AM - 10 PM<br />
+                Friday - Saturday: 11 AM - 11 PM<br />
+                Sunday: 12 PM - 9 PM
+              </p>
+            </div>
+          </div>
+
+          <button class="call-btn" onclick="window.open('tel:+15551234567')">
+            Call Us Now
+          </button>
+        </div>
+
+        <div class="contact-form">
+          <h3>Send us a Message</h3>
+          <form>
+            <div class="form-group">
+              <label for="contactName">Your Name</label>
+              <input
+                type="text"
+                id="contactName"
+                name="contactName"
+                placeholder="Enter your name"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="contactEmail">Your Email</label>
+              <input
+                type="email"
+                id="contactEmail"
+                name="contactEmail"
+                placeholder="Enter your email"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input
+                type="text"
+                id="subject"
+                name="subject"
+                placeholder="Enter subject"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Enter your message..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+        <!-- Footer Section -->
+    <footer>
+      <div class="footer-container">
+        <div class="footer-about">
+          <h3>The Restaurant</h3>
+          <p>
+            Experience fine dining like never before. We serve love, flavor,
+            and unforgettable moments in every dish.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#booking">Booking</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h4>Contact Info</h4>
+          <p>📍 Sukkur, Sindh 65200</p>
+          <p>📞 +921-234567</p>
+          <p>✉️ info@therestaurant.com</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 The Restaurant | Designed by Muhammad bin Azam 🍽️</p>
+      </div>
+    </footer>
+
+  </body>
+</html>
